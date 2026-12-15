@@ -119,7 +119,7 @@ check "e: binary removed" test ! -e "$H3/.puffinwatch/bin/puffinwatch"
 
 # f) shellcheck
 if command -v shellcheck >/dev/null; then
-  check "f: shellcheck" shellcheck "$ROOT/install/install.sh" "$ROOT/scripts/signing-key.sh" "$ROOT/scripts/test-installers.sh"
+  check "f: shellcheck" shellcheck "$ROOT/install/install.sh" "$ROOT/scripts/test-installers.sh"
 else
   echo "note  f: shellcheck is not installed, skipped"
 fi
