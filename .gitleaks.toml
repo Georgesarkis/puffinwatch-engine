@@ -1,0 +1,8 @@
+[extend]
+useDefault = true
+
+# Fake Windsurf keys used as test fixtures (the tests check they are never uploaded).
+[[allowlists]]
+description = "fake ws-key-* fixtures in tests"
+paths = ['''packages/engine/test/.*\.test\.ts''']
+regexes = ['''ws-key-[A-Za-z0-9-]+''']

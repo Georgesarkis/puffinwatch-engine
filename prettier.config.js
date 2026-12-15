@@ -1,0 +1,6 @@
+export default {
+  printWidth: 160,
+  singleQuote: false,
+  semi: true,
+  trailingComma: "all",
+};

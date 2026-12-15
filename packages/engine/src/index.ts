@@ -1,0 +1,20 @@
+// The engine's public surface: what the CLI (presentation) may call. Everything else is internal.
+export { buildUpload } from "./application/build-upload.js";
+export { defaultDeviceName } from "./application/device-login.js";
+export { isStandalone } from "./application/service.js";
+export { agentInstall, agentStatus, agentUninstall, loadAll, login, restartAgent, runAgent } from "./main.js";
+export { normalizeServer, updateNotice } from "./application/update-notice.js";
+export { setInstallBase, setVersion } from "./domain/version.js";
+export { configDir, deleteConfig, readConfig, teamEnv, type TeamConfig, writeConfig } from "./infrastructure/config/config-store.js";
+export { logout, push } from "./infrastructure/egress/server-client.js";
+export { fileLogger } from "./infrastructure/log/file-logger.js";
+export { antigravityDoctor } from "./infrastructure/plans/vendors/antigravity-plan.js";
+export { diagnoseClaudePlan } from "./infrastructure/plans/vendors/claude-plan.js";
+export { codexDoctor } from "./infrastructure/plans/vendors/codex-plan.js";
+export { copilotDoctor } from "./infrastructure/plans/vendors/copilot-plan.js";
+export { deleteCursorTeamKey, probeCursorTeamKey, readCursorTeamKey, validCursorTeamKey, writeCursorTeamKey } from "./infrastructure/plans/vendors/cursor-team.js";
+export { windsurfDoctor } from "./infrastructure/plans/vendors/windsurf-plan.js";
+export { openBrowser } from "./infrastructure/platform/open-browser.js";
+export { discoverClaudeAccounts } from "./infrastructure/tools/accounts.js";
+export { loadClaudeCode } from "./infrastructure/tools/parsers/claude-code.js";
+export { isDir } from "./infrastructure/tools/parsers/files.js";

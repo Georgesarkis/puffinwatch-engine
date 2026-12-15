@@ -1,0 +1,12 @@
+{
+  "name": "puffinwatch",
+  "version": "0.1.14",
+  "description": "See what your AI coding tools cost and when you'll hit the limit. Only token counts, never prompts or code.",
+  "type": "module",
+  "bin": { "puffinwatch": "dist/index.js", "limitclock": "dist/index.js" },
+  "files": ["dist"],
+  "license": "Apache-2.0",
+  "scripts": { "build": "tsc -p tsconfig.json", "typecheck": "tsc -p tsconfig.json --noEmit", "start": "node dist/index.js" },
+  "dependencies": { "@puffinwatch/engine": "workspace:*", "@puffinwatch/protocol": "workspace:*", "@puffinwatch/vendors": "workspace:*" },
+  "engines": { "node": ">=20" }
+}
