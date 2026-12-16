@@ -1,8 +1,10 @@
 # PuffinWatch engine
 
-The open-source part of [PuffinWatch](https://puffinwatch.bytepuffin.com): the `puffinwatch` CLI and background agent that run on your computer and track what your AI coding tools (Claude Code, Codex, Gemini CLI, Cursor, OpenCode, Copilot and others) cost and how close you are to their limits.
+The open-source part of [PuffinWatch](https://puffinwatch.bytepuffin.com): the `puffinwatch` CLI and background agent that run on your computer and track what your AI coding tools (Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, Antigravity, OpenCode and Windsurf) cost and how close you are to their limits.
 
-It is Apache-2.0 so you can read exactly what runs on your machine.
+It is Apache-2.0 so you can read exactly what runs on your machine. Only two files can use the internet (`packages/engine/src/infrastructure/egress/`), and only to your PuffinWatch server and a short list of AI vendor hosts; tests check this on every change. The website, server and phone app are closed source.
+
+Downloads: [puffinwatch-releases](https://github.com/Georgesarkis/puffinwatch-releases/releases) · Dashboard and phone app: [puffinwatch.bytepuffin.com](https://puffinwatch.bytepuffin.com)
 
 ## What it reads, and what it sends
 
